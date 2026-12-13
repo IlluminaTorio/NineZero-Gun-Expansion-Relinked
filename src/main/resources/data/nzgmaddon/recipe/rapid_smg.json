@@ -1,0 +1,13 @@
+{
+  "type": "cgm:workbench",
+  "materials": [
+    {
+      "tag": "c:ingots/iron",
+      "count": 23
+    }
+  ],
+  "result": {
+    "id": "nzgmaddon:rapid_smg",
+    "count": 1
+  }
+}

@@ -1,0 +1,18 @@
+{
+  "type": "cgm:workbench",
+  "materials": [
+    {
+      "tag": "c:ingots/iron",
+      "count": 29
+    }
+  ],
+  "result": {
+    "id": "nzgmaddon:automatic_sniper_rifle",
+    "count": 1,
+    "components": {
+      "minecraft:custom_data": {
+        "HandguardVariant": 1
+      }
+    }
+  }
+}

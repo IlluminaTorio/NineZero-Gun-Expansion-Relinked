@@ -1,0 +1,13 @@
+{
+  "type": "cgm:workbench",
+  "materials": [
+    {
+      "tag": "c:ingots/iron",
+      "count": 18
+    }
+  ],
+  "result": {
+    "id": "nzgmaddon:uzi",
+    "count": 1
+  }
+}

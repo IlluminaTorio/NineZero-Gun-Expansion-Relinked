@@ -1,0 +1,13 @@
+{
+  "type": "cgm:workbench",
+  "materials": [
+    {
+      "count": 24,
+      "tag": "c:ingots/iron"
+    }
+  ],
+  "result": {
+    "id": "nzgmaddon:pump_shotgun",
+    "count": 1
+  }
+}

@@ -1,0 +1,13 @@
+{
+  "type": "cgm:workbench",
+  "materials": [
+    {
+      "tag": "c:ingots/iron",
+      "count": 28
+    }
+  ],
+  "result": {
+    "id": "nzgmaddon:battle_rifle",
+    "count": 1
+  }
+}

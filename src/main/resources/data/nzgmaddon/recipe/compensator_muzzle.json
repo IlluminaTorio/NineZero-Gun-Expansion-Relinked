@@ -1,0 +1,13 @@
+{
+  "type": "cgm:workbench",
+  "materials": [
+    {
+      "count": 5,
+      "tag": "c:nuggets/iron"
+    }
+  ],
+  "result": {
+    "id": "nzgmaddon:compensator_muzzle",
+    "count": 1
+  }
+}

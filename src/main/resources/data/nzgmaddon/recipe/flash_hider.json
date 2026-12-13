@@ -1,0 +1,13 @@
+{
+  "type": "cgm:workbench",
+  "materials": [
+    {
+      "count": 2,
+      "tag": "c:nuggets/iron"
+    }
+  ],
+  "result": {
+    "id": "nzgmaddon:flash_hider",
+    "count": 1
+  }
+}

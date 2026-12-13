@@ -1,0 +1,13 @@
+{
+  "type": "cgm:workbench",
+  "materials": [
+    {
+      "tag": "c:ingots/iron",
+      "count": 30
+    }
+  ],
+  "result": {
+    "id": "nzgmaddon:machine_gun",
+    "count": 1
+  }
+}

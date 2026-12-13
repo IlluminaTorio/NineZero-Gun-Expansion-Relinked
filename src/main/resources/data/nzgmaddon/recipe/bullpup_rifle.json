@@ -1,0 +1,17 @@
+{
+  "type": "cgm:workbench",
+  "materials": [
+    {
+      "tag": "c:ingots/iron",
+      "count": 29
+    },
+    {
+      "item": "minecraft:gray_wool",
+      "count": 1
+    }
+  ],
+  "result": {
+    "id": "nzgmaddon:bullpup_rifle",
+    "count": 1
+  }
+}

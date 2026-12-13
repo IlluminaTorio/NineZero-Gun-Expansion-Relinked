@@ -1,0 +1,13 @@
+{
+  "type": "cgm:workbench",
+  "materials": [
+    {
+      "tag": "c:ingots/iron",
+      "count": 15
+    }
+  ],
+  "result": {
+    "id": "nzgmaddon:revolver",
+    "count": 1
+  }
+}

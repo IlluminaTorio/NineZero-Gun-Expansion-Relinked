@@ -1,0 +1,19 @@
+{
+  "type": "cgm:workbench",
+  "materials": [
+    {
+      "count": 24,
+      "tag": "c:ingots/iron"
+    }
+  ],
+  "result": {
+    "id": "nzgmaddon:pump_shotgun",
+    "count": 1,
+    "components": {
+      "minecraft:custom_model_data": 1,
+      "minecraft:custom_data": {
+        "HeatShield": 1
+      }
+    }
+  }
+}

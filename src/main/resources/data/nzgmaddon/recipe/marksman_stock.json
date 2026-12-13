@@ -1,0 +1,17 @@
+{
+  "type": "cgm:workbench",
+  "materials": [
+    {
+      "tag": "c:nuggets/iron",
+      "count": 10
+    },
+    {
+      "item": "minecraft:gray_wool",
+      "count": 2
+    }
+  ],
+  "result": {
+    "id": "nzgmaddon:marksman_stock",
+    "count": 1
+  }
+}

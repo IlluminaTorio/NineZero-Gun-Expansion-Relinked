@@ -1,0 +1,21 @@
+plugins {
+    id 'java-library'
+    id 'net.neoforged.moddev' version '2.0.150'
+}
+group = 'zaeonninezero.nzgmaddon'
+version = '1.5.0-port.1-NeoForge-1.21.1'
+base.archivesName = 'NZGE'
+java.toolchain.languageVersion = JavaLanguageVersion.of(21)
+java.withSourcesJar()
+repositories { maven { url = 'https://cursemaven.com'; content { includeGroup 'curse.maven' } } }
+dependencies {
+    implementation 'curse.maven:mrcrayfishs-gun-mod-unofficial-945471:9915131'
+    implementation 'curse.maven:framework-549225:7530361'
+}
+neoForge {
+    version = '21.1.268'
+    mods { nzgmaddon { sourceSet sourceSets.main } }
+    runs { client { client() } }
+}
+tasks.withType(JavaCompile).configureEach { options.encoding = 'UTF-8' }
+tasks.named('jar').configure { from('LICENSE'); from('NOTICE.md') }

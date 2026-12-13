@@ -1,0 +1,13 @@
+{
+  "type": "cgm:workbench",
+  "materials": [
+    {
+      "count": 7,
+      "tag": "c:nuggets/iron"
+    }
+  ],
+  "result": {
+    "id": "nzgmaddon:bipod",
+    "count": 1
+  }
+}

@@ -1,0 +1,17 @@
+{
+  "type": "cgm:workbench",
+  "materials": [
+    {
+      "count": 12,
+      "tag": "c:nuggets/iron"
+    },
+    {
+      "count": 1,
+      "item": "minecraft:sponge"
+    }
+  ],
+  "result": {
+    "id": "nzgmaddon:performance_silencer",
+    "count": 1
+  }
+}
